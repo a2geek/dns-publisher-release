@@ -10,8 +10,8 @@ github.com/cloudfoundry-community/gogobosh v0.0.0-20241029224830-82866ed2d523 h1
 github.com/cloudfoundry-community/gogobosh v0.0.0-20241029224830-82866ed2d523/go.mod h1:O4aGAVBGvhk4oOo9SslhhxK/SYH3wdyjZ+WOm1RBbwE=
 github.com/cloudfoundry/bosh-utils v0.0.676 h1:a3FDls4JXgFFhbn5WIHL0uQtzQdclA0mP70LvocfQFs=
 github.com/cloudfoundry/bosh-utils v0.0.676/go.mod h1:1XgW6+mgplBPRfS7gqLeL/3BDP7i115PZxnILRPFnjA=
-github.com/cloudfoundry/go-cfclient/v3 v3.0.0-beta.2 h1:1HKWIT9rW8ba9D1hvZ8pp8tw1oUtJTOnkm+weMMgzs0=
-github.com/cloudfoundry/go-cfclient/v3 v3.0.0-beta.2/go.mod h1:2hKF056rrPFalZQJVwfFY0qvjfcZTQMcuCLACubHCn8=
+github.com/cloudfoundry/go-cfclient/v3 v3.0.0 h1:6E7GCExYkHWKfXaDNp0ofcoJS2wB3ZT09H1wDPYV+II=
+github.com/cloudfoundry/go-cfclient/v3 v3.0.0/go.mod h1:2hKF056rrPFalZQJVwfFY0qvjfcZTQMcuCLACubHCn8=
 github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851 h1:oy59UYcspoP44ggE8DM3kjxl1+sTFd802bbZlBBhBMk=
 github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851/go.mod h1:72EEm1oq5oXqGfu9XGtaRPWEcAFYd/P10cMNln0QhA8=
 github.com/cloudfoundry/socks5-proxy v0.2.197 h1:s1tEIafEEJI2VtP11ZyQ/fWTRjayC0kXTqfdaEfH798=
