@@ -39,7 +39,7 @@ github.com/jpillora/backoff
 # github.com/nu7hatch/gouuid v0.0.0-20131221200532-179d4d0c4d8d
 ## explicit
 github.com/nu7hatch/gouuid
-# golang.org/x/crypto v0.61.0
+# golang.org/x/crypto v0.62.0
 ## explicit; go 1.26.0
 golang.org/x/crypto/blowfish
 golang.org/x/crypto/chacha20
@@ -50,7 +50,7 @@ golang.org/x/crypto/internal/alias
 golang.org/x/crypto/internal/poly1305
 golang.org/x/crypto/ssh
 golang.org/x/crypto/ssh/internal/bcrypt_pbkdf
-# golang.org/x/net v0.64.0
+# golang.org/x/net v0.65.0
 ## explicit; go 1.26.0
 golang.org/x/net/context
 golang.org/x/net/internal/socks
