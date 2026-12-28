@@ -4,8 +4,8 @@ code.cloudfoundry.org/tlsconfig
 # github.com/cloudfoundry-community/gogobosh v0.0.0-20241029224830-82866ed2d523
 ## explicit; go 1.22.0
 github.com/cloudfoundry-community/gogobosh
-# github.com/cloudfoundry/bosh-utils v0.0.681
-## explicit; go 1.26.11
+# github.com/cloudfoundry/bosh-utils v0.0.683
+## explicit; go 1.26.12
 github.com/cloudfoundry/bosh-utils/errors
 github.com/cloudfoundry/bosh-utils/httpclient
 github.com/cloudfoundry/bosh-utils/logger
@@ -24,8 +24,8 @@ github.com/cloudfoundry/go-cfclient/v3/resource
 # github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851
 ## explicit; go 1.21.0
 github.com/cloudfoundry/go-socks5
-# github.com/cloudfoundry/socks5-proxy v0.2.199
-## explicit; go 1.26.11
+# github.com/cloudfoundry/socks5-proxy v0.2.200
+## explicit; go 1.26.12
 github.com/cloudfoundry/socks5-proxy
 # github.com/fsnotify/fsnotify v1.10.1
 ## explicit; go 1.23
